@@ -205,3 +205,27 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# UI Test Framework Additions
+
+# IDE folders
+.idea/
+.vscode/
+
+# Selenium / Behave reports
+reports/
+*.log
+
+# HTML documentation output (if generated)
+site/
+docs/_build/
+
+# Local browser drivers
+chromedriver
+geckodriver
+
+# Node-based tools (future-proofing)
+node_modules/
+
+# Misc
+.DS_Store
