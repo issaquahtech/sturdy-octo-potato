@@ -1,0 +1,93 @@
+{
+  "login_username": [
+    {
+      "platform": ["web"],
+      "environment": ["dev", "test", "qa"],
+      "xpath": "//input[@name='username']"
+    },
+    {
+      "platform": ["android"],
+      "environment": ["*"],
+      "xpath": "//android.widget.EditText[@resource-id='username']"
+    },
+    {
+      "platform": ["ios"],
+      "environment": ["*"],
+      "xpath": "//XCUIElementTypeTextField[@name='username']"
+    },
+    {
+      "platform": ["*"],
+      "environment": ["*"],
+      "id": "username"
+    }
+  ],
+
+  "login_password": [
+    {
+      "platform": ["web"],
+      "environment": ["dev", "test", "qa"],
+      "xpath": "//input[@name='password']"
+    },
+    {
+      "platform": ["android"],
+      "environment": ["*"],
+      "xpath": "//android.widget.EditText[@password='true']"
+    },
+    {
+      "platform": ["ios"],
+      "environment": ["*"],
+      "xpath": "//XCUIElementTypeSecureTextField"
+    },
+    {
+      "platform": ["*"],
+      "environment": ["*"],
+      "id": "password"
+    }
+  ],
+
+  "login_button": [
+    {
+      "platform": ["web"],
+      "environment": ["dev", "test"],
+      "xpath": "//input[@value='Log In']"
+    },
+    {
+      "platform": ["android"],
+      "environment": ["*"],
+      "xpath": "//android.widget.Button[@text='Log In']"
+    },
+    {
+      "platform": ["ios"],
+      "environment": ["*"],
+      "xpath": "//XCUIElementTypeButton[@name='Log In']"
+    },
+    {
+      "platform": ["*"],
+      "environment": ["*"],
+      "id": "loginBtn"
+    }
+  ],
+
+  "customer_login_header": [
+    {
+      "platform": ["web"],
+      "environment": ["dev", "test"],
+      "xpath": "//h2[text()='Customer Login']"
+    },
+    {
+      "platform": ["android"],
+      "environment": ["*"],
+      "xpath": "//h2[text()='Customer Login']"
+    },
+    {
+      "platform": ["ios"],
+      "environment": ["*"],
+      "xpath": "//h2[text()='Customer Login']"
+    },
+    {
+      "platform": ["*"],
+      "environment": ["*"],
+      "xpath": "//h2[text()='Customer Login']"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "accounts_overview_title": [
+    {
+      "platform": ["web"],
+      "environment": ["*"],
+      "xpath": "//h1[@class='title'][contains(text(),'Accounts Overview')]"
+    },
+    {
+      "platform": ["android"],
+      "environment": ["*"],
+      "xpath": "//android.widget.TextView[@text='Accounts Overview']"
+    },
+    {
+      "platform": ["ios"],
+      "environment": ["*"],
+      "xpath": "//XCUIElementTypeStaticText[@name='Accounts Overview']"
+    }
+  ]
+}
